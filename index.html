@@ -4,4 +4,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width, initial-scale=1.0">
-    <
+    <title>Gerador de senhas</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+
+<body>
+    <section class="conteudo">
+        <div class="conteudo-titulo">
+            <img src="unlock.svg" alt="cadeado fechado">
+            <h2 class="titulo-principal">Gerador de senhas</h2>
+            <h3 class="titulo-secundario">Gere instantaneamente uma senha aleatoria e segura</h3>
+        </div>
+        <div class="conteudo-senha">
+            <label for="senha">Senha</label>
+            <input name="senha" type="text" id="campo-senha">
+        </div>
+        <div class="parametro">
+            <h3 class="parametro-titulo">Personalize sua senha</h3>
+            <div class="parametro-coluna__senha">
+                <div class="parametro-senha">
+                    <h4 class="parametro-senha__titulo">Numero de caracteres</h4>
+                    <div class="parametro-senha-botoes">
+                        <button class="parametro-senha__botao">-</button>
+                        <p class="parametro-senha__texto">12</p>
+                        <button class="parametro-senha__botao">+</button>
+                    </div>
+                </div>               
+                <div class="parametro-senha">
+                    <h4 class="parametro-senha__titulo">Caracteristicas da senha</h4>
+                    <intup name="maisculo" type="checkbox">
+                    <label for="maisculo">Letras maiscúlas</label>
+                    <intup  name="minusculo" type="checkbox"></intup>
+                    <label for="minusculo">Letras minusculas</label>
+                </div>
+                <div class="parametro-senha">
+                    <h4 class="parametro-senha__titulo">Forca da senha</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
