@@ -1,11 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto&family=Roboto+Mono&display=swap');
 
 :root{
-    --branco: white;
-    --cor-de-fundo: #e74094fb;
-    --fundo-senha: #e683fa;
-    --fundo-texto: #a4f079;
-    --borda: #4c91e0;
+    --branco: rgb(0, 0, 0);
+    --cor-de-fundo: #f0a6cbfb;
+    --fundo-senha: #f7c6e2;
+    --fundo-texto: oklab(86.09700000000001% 0.05471 -0.02678);
+    --borda: #f53686;
     --roboto: 'Roboto', sans-serif;
     --roboto-mono: 'Roboto Mono', monospace;
 }
@@ -91,10 +91,17 @@ body{
 }
 
 .parametro-senha__botao{
-
+    background-color: var(--cor-de-fundo);
+    color: var(--branco)
+    border: 2px solid var(var(--borda))
+    padding: 24px;
+    font-size: 24px;
 }
 .parametro-senha__texto{
-
+    border-top: 2xp solid var(--borda)
+    border-bottom: 2xp solid var(--borda)
+    padding: 24px;
+    margin: 0px;
 }
 
 @media screen and (min-width: 768px) {
