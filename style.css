@@ -105,7 +105,10 @@ body{
     margin: 0px;
     font-size: 24xp;
 
-}   
+}  
+label{
+    font-size: 20xp;
+} 
 
 @media screen and (min-width: 768px) {
     .parametro-coluna__senha{
