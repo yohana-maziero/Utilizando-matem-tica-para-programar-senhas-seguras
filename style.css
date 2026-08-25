@@ -92,24 +92,28 @@ body{
 
 .parametro-senha__botao{
     background-color: var(--cor-de-fundo);
-    color: var(--branco)
-    border: 2px solid var(var(--borda))
+    color: var(--branco);
+    border: 2px solid var(--borda);
     padding: 24px;
-    font-size: 24px;
-    cursor: pointer;
 }
+
 .parametro-senha__texto{
-    border-top: 2xp solid var(--borda)
-    border-bottom: 2px solid var(--borda)
+    border-top: 2px solid var(--borda);
+    border-bottom: 2px solid var(--borda);
     padding: 24px;
-    margin: 0px;
-    font-size: 24xp;
+    margin: 0;
+    font-size: 24px;
 
 }  
 label{
-    font-size: 20xp;
+    font-size: 20px;
 } 
 
+.checkbox{
+    width: 20px;
+    height: 20px;
+    cursor:pointer;
+}
 @media screen and (min-width: 768px) {
     .parametro-coluna__senha{
         flex-direction: row;
